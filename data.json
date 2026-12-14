@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T02:10:40.827402+00:00",
+  "updated_at": "2026-12-14T17:58:30.508370+00:00",
   "river": {
     "stationName": "Lencongan Sg. Malim di Klebang Besar U/S",
     "series": [],
@@ -11,9 +11,9 @@
   },
   "river_status": "unknown",
   "tide": {
-    "current_height_m": 2.0,
-    "next_high_height_m": 2.033,
-    "next_high_time": "2026-12-14T10:43:11",
+    "current_height_m": 1.19,
+    "next_high_height_m": 1.926,
+    "next_high_time": "2026-12-15T11:20:12",
     "extremes": [
       {
         "type": "high",

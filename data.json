@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T09:40:28.964273+00:00",
+  "updated_at": "2026-12-25T16:50:52.348463+00:00",
   "river": {
     "stationName": "Lencongan Sg. Malim di Klebang Besar U/S",
     "series": [
@@ -562,19 +562,111 @@
       {
         "timestamp": "2026-12-25T14:00:00",
         "wl": 0
+      },
+      {
+        "timestamp": "2026-12-25T18:30:00",
+        "wl": 0.1
+      },
+      {
+        "timestamp": "2026-12-25T18:45:00",
+        "wl": 0.25
+      },
+      {
+        "timestamp": "2026-12-25T19:00:00",
+        "wl": 0.35
+      },
+      {
+        "timestamp": "2026-12-25T19:15:00",
+        "wl": 0.44
+      },
+      {
+        "timestamp": "2026-12-25T19:30:00",
+        "wl": 0.5
+      },
+      {
+        "timestamp": "2026-12-25T19:45:00",
+        "wl": 0.57
+      },
+      {
+        "timestamp": "2026-12-25T20:00:00",
+        "wl": 0.61
+      },
+      {
+        "timestamp": "2026-12-25T20:15:00",
+        "wl": 0.64
+      },
+      {
+        "timestamp": "2026-12-25T20:30:00",
+        "wl": 0.67
+      },
+      {
+        "timestamp": "2026-12-25T20:45:00",
+        "wl": 0.68
+      },
+      {
+        "timestamp": "2026-12-25T21:00:00",
+        "wl": 0.7
+      },
+      {
+        "timestamp": "2026-12-25T21:15:00",
+        "wl": 0.73
+      },
+      {
+        "timestamp": "2026-12-25T21:30:00",
+        "wl": 0.74
+      },
+      {
+        "timestamp": "2026-12-25T21:45:00",
+        "wl": 0.76
+      },
+      {
+        "timestamp": "2026-12-25T22:00:00",
+        "wl": 0.77
+      },
+      {
+        "timestamp": "2026-12-25T22:15:00",
+        "wl": 0.8
+      },
+      {
+        "timestamp": "2026-12-25T22:30:00",
+        "wl": 0.81
+      },
+      {
+        "timestamp": "2026-12-25T22:45:00",
+        "wl": 0.83
+      },
+      {
+        "timestamp": "2026-12-25T23:00:00",
+        "wl": 0.84
+      },
+      {
+        "timestamp": "2026-12-25T23:15:00",
+        "wl": 0.85
+      },
+      {
+        "timestamp": "2026-12-25T23:30:00",
+        "wl": 0.87
+      },
+      {
+        "timestamp": "2026-12-25T23:45:00",
+        "wl": 0.89
+      },
+      {
+        "timestamp": "2026-12-26T00:00:00",
+        "wl": 0.9
       }
     ],
     "alertSetPoint": 1.4,
     "warningSetPoint": 1.58,
     "dangerSetPoint": 2,
-    "latest_wl": 0,
-    "latest_time": "2026-12-25T14:00:00"
+    "latest_wl": 0.9,
+    "latest_time": "2026-12-26T00:00:00"
   },
   "river_status": "normal",
   "tide": {
-    "current_height_m": 0.99,
-    "next_high_height_m": 1.965,
-    "next_high_time": "2026-12-25T20:41:21",
+    "current_height_m": 0.82,
+    "next_high_height_m": 2.396,
+    "next_high_time": "2026-12-26T09:37:52",
     "extremes": [
       {
         "type": "high",
@@ -1665,5 +1757,5 @@
       }
     ]
   },
-  "tide_alerted_next_high_time": null
+  "tide_alerted_next_high_time": "2026-12-26T09:37:52"
 }

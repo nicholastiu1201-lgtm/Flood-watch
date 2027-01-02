@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T07:06:27.829544+00:00",
+  "updated_at": "2027-01-02T14:47:48.445324+00:00",
   "river": {
     "stationName": "Lencongan Sg. Malim di Klebang Besar U/S",
     "series": [
@@ -2550,19 +2550,71 @@
       {
         "timestamp": "2027-01-02T15:00:00",
         "wl": 0.59
+      },
+      {
+        "timestamp": "2027-01-02T15:15:00",
+        "wl": 0.58
+      },
+      {
+        "timestamp": "2027-01-02T15:30:00",
+        "wl": 0.57
+      },
+      {
+        "timestamp": "2027-01-02T15:45:00",
+        "wl": 0.57
+      },
+      {
+        "timestamp": "2027-01-02T16:00:00",
+        "wl": 0.57
+      },
+      {
+        "timestamp": "2027-01-02T16:15:00",
+        "wl": 0.56
+      },
+      {
+        "timestamp": "2027-01-02T16:30:00",
+        "wl": 0.55
+      },
+      {
+        "timestamp": "2027-01-02T16:45:00",
+        "wl": 0.53
+      },
+      {
+        "timestamp": "2027-01-02T17:00:00",
+        "wl": 0.52
+      },
+      {
+        "timestamp": "2027-01-02T17:15:00",
+        "wl": 0.51
+      },
+      {
+        "timestamp": "2027-01-02T17:30:00",
+        "wl": 0.26
+      },
+      {
+        "timestamp": "2027-01-02T17:45:00",
+        "wl": 0.13
+      },
+      {
+        "timestamp": "2027-01-02T18:00:00",
+        "wl": 0.06
+      },
+      {
+        "timestamp": "2027-01-02T18:15:00",
+        "wl": 0.01
       }
     ],
     "alertSetPoint": 1.4,
     "warningSetPoint": 1.58,
     "dangerSetPoint": 2,
-    "latest_wl": 0.59,
-    "latest_time": "2027-01-02T15:00:00"
+    "latest_wl": 0.01,
+    "latest_time": "2027-01-02T18:15:00"
   },
   "river_status": "normal",
   "tide": {
-    "current_height_m": 1.21,
-    "next_high_height_m": 1.223,
-    "next_high_time": "2027-01-02T15:39:35",
+    "current_height_m": 0.88,
+    "next_high_height_m": 1.964,
+    "next_high_time": "2027-01-03T04:52:26",
     "extremes": [
       {
         "type": "low",
